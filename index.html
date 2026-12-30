@@ -21,9 +21,10 @@ body{background:#fff;color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;
 nav.top{height:88px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;gap:24px}
 nav.top .logo{color:var(--ink);display:flex}
 nav.top .logo svg{width:117px;height:40px}
-nav.top ul{display:flex;gap:28px;list-style:none;font-size:15px;font-weight:500;margin:0;padding:0}
+nav.top ul{display:flex;gap:30px;list-style:none;font-size:16px;font-weight:500;margin:0 0 0 auto;padding:0}nav.top .ext{width:11px;height:11px;margin-left:7px;vertical-align:1px}
 nav.top a{color:var(--ink);text-decoration:none}
-nav.top .lang{font-size:14px;color:#888}nav.top .lang b{color:var(--ink);font-weight:500}
+nav.top .lang{font-size:16px;color:#4e4e4e;display:flex;align-items:center;gap:12px;margin-left:12px}nav.top .lang b{color:var(--ink);font-weight:500}nav.top .lang i{width:1px;height:16px;background:#d9d9d9}
+@media(max-width:1380px){nav.top ul{gap:22px;font-size:15px}}@media(max-width:1240px){nav.top ul{gap:16px;font-size:14px}}
 .hero{position:relative;margin:0 24px 24px;height:calc(100svh - 112px);min-height:640px;border-radius:16px;overflow:hidden;background:var(--card);isolation:isolate;transition:background .5s}
 .hero.yel{background:var(--yel)}
 .bg{position:absolute;inset:0;z-index:0;pointer-events:none;opacity:0;transition:opacity .6s}
@@ -90,9 +91,9 @@ h1{font-size:36px}.lead{font-size:16px;margin-top:16px}.btns{margin-top:24px;gap
 .blob.au{opacity:0;transition:opacity .8s;aspect-ratio:1}
 .hero[data-v] .blob.au-b{width:62%;left:auto;bottom:auto;right:-6%;top:-48%;animation-duration:22s}
 .hero[data-v] .blob.au-m{width:50%;left:auto;top:auto;right:-16%;bottom:-46%;animation-duration:26s;animation-direction:alternate-reverse}
-.hero[data-v=a] .blob.au,.hero[data-v=b] .blob.au{opacity:1}
-.hero[data-v=a] .blob:not(.au),.hero[data-v=b] .blob:not(.au){width:38%!important;right:auto!important;top:auto!important;left:-16%!important;bottom:-36%!important;opacity:.7}
-#ghost{opacity:0;transition:opacity .6s}.hero[data-v=k] #ghost{opacity:.34}
+.hero[data-v=a] .blob.au,.hero[data-v=k] .blob.au{opacity:1}
+.hero[data-v=a] .blob:not(.au),.hero[data-v=k] .blob:not(.au){width:38%!important;right:auto!important;top:auto!important;left:-16%!important;bottom:-36%!important;opacity:.7}
+#ghost{opacity:0;transition:opacity .6s}.hero[data-v=k] #ghost{opacity:0}
 .rot mark.ap{background:var(--ap);color:#fff;padding:0 .14em .04em;margin-left:-.02em;font-weight:500;box-decoration-break:clone;-webkit-box-decoration-break:clone;transition:background .4s}
 .hero[data-v=a] .rot{transition:opacity .3s}.hero[data-v=a] .rot.out{transform:none}
 .hero[data-v=a] .btn.sec{display:none}.hero[data-v=a] .btn.pri{background:transparent;border:1.5px solid var(--ink);padding:12.5px 22.5px}
@@ -107,8 +108,8 @@ h1{font-size:36px}.lead{font-size:16px;margin-top:16px}.btns{margin-top:24px;gap
 <body>
 <nav class="top" aria-label="Główna">
   <a class="logo" href="#" aria-label="K+PR"><svg viewBox="0 0 117 40" fill="none"><path id="logoK" fill="currentColor" fill-rule="evenodd"/><path id="logoP" fill="currentColor"/><path d="M97.5351 27.4631H102.236C104.584 27.4631 106.274 29.0559 106.274 31.3298C106.274 33.6038 104.554 35.2868 102.236 35.2868H99.3813V40H97.5351V27.4631ZM102.09 33.5888C103.435 33.5888 104.388 32.6371 104.388 31.3298C104.388 30.0225 103.435 29.146 102.09 29.146H99.3813V33.5888H102.09Z" fill="currentColor"/><path d="M108.085 27.4631H112.891C115.53 27.4631 117 28.9857 117 30.9542C117 32.3316 116.227 33.4435 114.918 33.6589V34.0145C115.761 34.2449 116.89 35.0914 116.89 36.9146V39.995H115.008V37.0599C115.008 35.9329 114.311 35.2317 112.982 35.2317H109.931V39.995H108.085V27.4581V27.4631ZM112.806 33.5337C114.115 33.5337 115.104 32.6221 115.104 31.3148C115.104 30.1127 114.261 29.1661 112.736 29.1661H109.936V33.5387H112.806V33.5337Z" fill="currentColor"/></svg></a>
-  <ul><li><a href="#">O nas</a></li><li><a href="#">Sektory</a></li><li><a href="#">Kompetencje</a></li><li><a href="#">Realizacje</a></li><li><a href="#">Newsroom</a></li><li><a href="#">Kontakt</a></li></ul>
-  <span class="lang"><b>PL</b> / EN</span>
+  <ul><li><a href="#">O nas</a></li><li><a href="#">Kluczowe sektory</a></li><li><a href="#">Kluczowe kompetencje</a></li><li><a href="#">Realizacje</a></li><li><a href="#">Newsroom</a></li><li><a href="#">Pracuj z&nbsp;nami<svg class="ext" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></li><li><a href="#">Kontakt</a></li></ul>
+  <span class="lang"><b>PL</b><i></i>EN</span>
 </nav>
 <div class="dock" role="toolbar" aria-label="Wersje hero">
   <button data-v="a" aria-pressed="true"><i>A</i>K+&nbsp;Style</button>
@@ -225,7 +226,7 @@ function placeholder(k){const c=document.createElement('canvas');c.width=1100;c.
 /* A: img/sektor-N.jpg (przygaszone, rozmyte); B: img/kolor/sektor-N.jpg (ostre, w kolorze), do czasu ich dostarczenia B pokazuje zdjęcia z A */
 const PHK=[];function setPhoto(k,src,col){const im=new Image();im.onload=()=>{(col?PHK:PH)[k]=im;delete PHC[k+'c'];delete PHC[k+'m']};im.onerror=()=>{};im.src=src}
 for(let k=0;k<7;k++)setPhoto(k,`img/sektor-${k+1}.jpg`,0);
-let colL=0;function loadCol(){if(colL)return;colL=1;for(let k=0;k<7;k++)setPhoto(k,`img/kolor/sektor-${k+1}.jpg`,1);ATM.forEach(u=>{const im=new Image();im.alt='';im.decoding='async';im.style.opacity=0;im.src=u;atmo.appendChild(im)})}
+let colL=0;function loadCol(){if(colL)return;colL=1;for(let k=0;k<7;k++)setPhoto(k,`img/kolor/sektor-${k+1}.jpg`,1);/* atmosfera ze zdjęć wyłączona (runda 26: w B to samo tło z aurą co w A) */}
 function photoTex(k){const col=view==='k',key=k+(col?'c':'m');if(PHC[key])return PHC[key];const src=(col&&PHK[k])||PH[k]||placeholder(k);
   const sw=src.naturalWidth||src.width,sh=src.naturalHeight||src.height,W=1600,H=Math.round(W*sh/sw),c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
   x.filter=col?'saturate(1.05)':'blur(1px) saturate(.9) contrast(.95) brightness(1.04)';if((CROP[col?'c':'m'][k]||{}).f){x.translate(W,0);x.scale(-1,1)}x.drawImage(src,0,0,W,H);return PHC[key]=c}
@@ -243,7 +244,7 @@ const atmo=document.getElementById('atmo');let atK=-9,atP=-9,atT0=-1;
 function drawAtmo(T){
   /* B: za szkłem atmosfera bieżącego sektora; każda plansza ma własny, wcześniej wczytany obrazek, więc przy zmianie nic się nie doczytuje ani nie dekoduje.
      Nowa wchodzi na starą przez 3,4 s z bardzo łagodnym początkiem i końcem; łączne krycie stałe, bez pulsowania jasności */
-  if(view!=='k'){if(atK!==-9){atmo.style.opacity=0;atK=atP=-9}return}
+  if(true){if(atK!==-9){atmo.style.opacity=0;atK=atP=-9}return}
   atmo.style.opacity=1;const ims=atmo.children,O=.55;if(!ims.length)return;
   if(aK!==atK){atP=atK;atK=aK;atT0=-1}
   const cur=ims[atK];if(atT0<0&&(atK<0||(cur&&cur.complete&&cur.naturalWidth)))atT0=T;
